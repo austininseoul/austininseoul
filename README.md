@@ -47,3 +47,4 @@ Building production browser agents, long-horizon agent memory, native macOS back
 ---
 
 [trycook.ai](https://trycook.ai) · [Research Papers](https://trycook.ai/research) · [LinkedIn](https://www.linkedin.com/in/austin-worthington-45759b192/) · [X (@austininseoul)](https://x.com/austininseoul) · [YouTube](https://www.youtube.com/@austinworthx)
+
