@@ -1,14 +1,14 @@
 # Austin Worthington
 
-**Principal AI Engineer & Head of Product at [Trycook.ai](https://trycook.ai)** · Longmont, CO (Remote)
+**Principal AI Engineer & Head of Product at [Trycook.ai](https://trycook.ai)** · **Anthropic AI Safety & Security Fellows Program Candidate (2026)** · Longmont, CO (Remote)
 
 Building production browser agents, long-horizon agent memory, native macOS background computer-use drivers, and multi-agent GTM systems. Former UC Berkeley Software Engineer and 8-figure DTC paid acquisition operator.
 
 [![Trycook.ai](https://img.shields.io/badge/Trycook.ai-Principal_AI_Engineer-111827?style=flat-square)](https://trycook.ai)
+[![Anthropic AI Safety](https://img.shields.io/badge/Anthropic_AI_Safety-Fellows_Candidate_2026-D97706?style=flat-square)](https://www.austinworthz.com)
 [![LongMemEval-S](https://img.shields.io/badge/%231_LongMemEval--S-98.5%25_Recall%405-059669?style=flat-square)](https://trycook.ai/research/memory)
 [![Cua Driver Bench v2](https://img.shields.io/badge/Cua_Driver_Bench_v2-97.0%25_(64%2F66)-2563EB?style=flat-square)](https://trycook.ai/research/cua)
 [![Web Odysseys](https://img.shields.io/badge/Web_Odysseys-95.6%25-4F46E5?style=flat-square)](https://trycook.ai/research/browser)
-[![BU Bench V1](https://img.shields.io/badge/BU_Bench_V1-94.0%25-4F46E5?style=flat-square)](https://trycook.ai/research/browser)
 [![Online-Mind2Web](https://img.shields.io/badge/Online--Mind2Web-93.4%25-4F46E5?style=flat-square)](https://trycook.ai/research/browser)
 
 ---
@@ -32,10 +32,10 @@ Building production browser agents, long-horizon agent memory, native macOS back
 
 ---
 
-### Agent-First Systems & Research
+### AI Safety Research & Agent-First Systems
 
+- **Anthropic AI Safety & Security Fellows Program Candidate (2026):** Designed falsifiable mechanistic evaluations comparing closed-loop live-weight lesion repair (`Cell-LM`, Homeostatic GRPO across L10-L17) against frozen-weight prompt telemetry (`Observer-LM`) on `Qwen3-8B` and `Llama-3.1-8B-Instruct` with frozen L18 probes and L19-L28 ablations.
 - **Clean-Room Agent Workspaces (1:1 REST API, CLI & MCP parity):** Built **OpenClud** (Docs/Slides/Sheets/Whiteboard/Bases), **OpenCap** (60fps 2D canvas screen-recording studio with 52 OpenAPI routes and 67-tool MCP server), **OpenCreative** (AI media studio + Streamable HTTP/stdio MCP), **OpenChart**, **OpenSubscribr**, and **OpenCalesto**. *(Private repositories - architecture walkthroughs and live demos available on request.)*
-- **Empirical AI Safety Research (2026):** Candidate for the Anthropic AI Safety & Security Fellows Program. Designed falsifiable mechanistic evaluations comparing closed-loop live-weight lesion repair (`Cell-LM`, Homeostatic GRPO across L10-L17) against frozen-weight prompt telemetry (`Observer-LM`) on `Qwen3-8B` and `Llama-3.1-8B-Instruct` with frozen L18 probes and L19-L28 ablations.
 - **Prior Experience:** Software Engineer at **UC Berkeley** (`2024-2025`). Previously scaled two DTC skincare brands (**Oia Skin** and **Depology**) to **8 figures in revenue** via cold paid social acquisition and co-built a commercial video studio in Seoul (`700+` paid social video ads, `+47%` average ROAS lift).
 
 ---
@@ -46,5 +46,4 @@ Building production browser agents, long-horizon agent memory, native macOS back
 
 ---
 
-[trycook.ai](https://trycook.ai) · [Research Papers](https://trycook.ai/research) · [LinkedIn](https://www.linkedin.com/in/austin-worthington-45759b192/) · [X (@austininseoul)](https://x.com/austininseoul) · [YouTube](https://www.youtube.com/@austinworthx)
-
+[austinworthz.com](https://www.austinworthz.com) · [trycook.ai](https://trycook.ai) · [Research Papers](https://trycook.ai/research) · [LinkedIn](https://www.linkedin.com/in/austin-worthington-45759b192/) · [X (@austinworthz)](https://x.com/austinworthz) · [YouTube](https://www.youtube.com/@austinworthx)
